@@ -1,20 +1,20 @@
 {
-  "name": "reflex_components_internal",
-  "package": "reflex-components-internal",
-  "version": "1.0.0",
-  "title": "مكتبة reflex_components_internal — مكتبة reflex_components_internal للغة APL للغة APL",
-  "description": "مكتبة reflex_components_internal للغة APL. كلمات عربية للغة APL تلف حزمة reflex_components_internal.",
-  "entry": "reflex_components_internal_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "reflex-components-internal"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "reflex_components_internal"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-reflex_components_internal"
+ "name": "reflex_components_internal",
+ "package": "reflex-components-internal",
+ "version": "1.0.0",
+ "title": "مكتبة reflex_components_internal للغة APL",
+ "description": "مكتبة reflex_components_internal للغة APL. كلمات عربية للغة APL تلف حزمة reflex_components_internal.",
+ "entry": "reflex_components_internal_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "reflex-components-internal"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "reflex_components_internal"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-reflex_components_internal"
 }
